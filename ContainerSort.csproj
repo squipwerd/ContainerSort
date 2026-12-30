@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Description>Adds a Sort button to storage containers: combines matching stacks, then sorts by category and name. For the host or single player; co-op friends do not need it.</Description>
   </PropertyGroup>
 </Project>
